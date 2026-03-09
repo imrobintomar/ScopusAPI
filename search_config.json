@@ -1,0 +1,6 @@
+{
+  "base_query": "TITLE-ABS-KEY(\"metabolic syndrome\")",
+  "year_start": 1990,
+  "year_end": 2026,
+  "output_csv": "scopus_metabolic_syndrome_bibliometrics.csv"
+}

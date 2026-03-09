@@ -1,0 +1,15 @@
+# Environment — never commit real API keys
+.env
+
+# Script outputs — ignore all generated data files regardless of filename
+*.csv
+scopus_progress.json
+*.csv.tmp
+*.json.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
