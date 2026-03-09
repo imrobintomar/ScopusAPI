@@ -1,6 +1,6 @@
-# Scopus Bibliometric Downloader
+# Scopus Bulk Data  Downloader
 
-A robust Python tool to bulk-download bibliometric records from the [Elsevier Scopus API](https://dev.elsevier.com/) for **any custom keyword or topic** — not just metabolic syndrome. Simply update `search_config.json` with your own search query, year range, and output filename. No code editing required.
+A robust Python tool to bulk-download bibliometric records from the [Elsevier Scopus API](https://dev.elsevier.com/) for **any custom keyword or topic** . Simply update `search_config.json` with your own search query, year range, and output filename. No code editing required.
 
 Built for researchers who need large-scale, reproducible literature datasets from Scopus.
 
@@ -197,7 +197,7 @@ Scopus limits offset-based pagination to ~5000 records per query. This script de
 1. First splits by **Source Type** (`j`, `p`, `b`, `k`, `r`, `d`)
 2. If still too large, splits further by **Document Type** (`ar`, `re`, `cp`, …)
 
-Since every record has exactly one Source Type and one Document Type, these splits are exhaustive — no records are missed.
+Since every record has exactly one Source Type and one Document Type, these splits are exhaustive  no records are missed.
 
 ---
 
@@ -221,8 +221,6 @@ Since every record has exactly one Source Type and one Document Type, these spli
 
 - GitHub: [https://github.com/imrobintomar](https://github.com/imrobintomar)
 - LinkedIn: [https://in.linkedin.com/in/robintomar](https://in.linkedin.com/in/robintomar)
-
-> **Attribution Notice**: This tool was created by Robin Tomar. If you use, share, or adapt this work, you must retain the original author details above. Modifying or removing the author attribution and continuing to run or distribute this script is a violation of the terms of use.
 
 ---
 
